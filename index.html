@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loren Ipsum Web | Port 8085</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <img src="assets/logo.svg" alt="Loren Ipsum Logo">
+    <nav>
+      <a href="#overview">Overview</a>
+      <a href="#repository">Files &amp; Builds</a>
+      <a href="app/demo-tool.html">Web App</a>
+    </nav>
+  </header>
+
+  <section id="overview" class="hero">
+    <h1>Loren Ipsum Project Hub</h1>
+    <p id="heroCopy">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    <button id="cycleTextBtn" class="btn">Generate New Placeholder Copy</button>
+  </section>
+
+  <section id="repository">
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">All Assets</button>
+      <button class="filter-btn" data-filter="web">Web, Media &amp; PWA</button>
+      <button class="filter-btn" data-filter="docs">Docs, Schemas &amp; SQL</button>
+      <button class="filter-btn" data-filter="builds">Installers &amp; Scripts</button>
+    </div>
+
+    <div class="grid">
+      <!-- Web, Media & PWA -->
+      <div class="card" data-category="web">
+        <span class="badge">HTML / CSS / JS</span>
+        <h3>Interactive Web App</h3>
+        <p>Browser application module placeholder.</p>
+        <a href="app/demo-tool.html">Launch App →</a>
+      </div>
+
+      <div class="card" data-category="web">
+        <span class="badge">SVG &amp; WEBP</span>
+        <h3>Brand Vector &amp; Media</h3>
+        <p>Scalable vector logo and next-gen compressed image.</p>
+        <a href="assets/logo.svg" target="_blank">logo.svg</a> |
+        <a href="assets/media/preview.webp" download>preview.webp</a>
+      </div>
+
+      <div class="card" data-category="web">
+        <span class="badge">MANIFEST.JSON</span>
+        <h3>PWA Web Manifest</h3>
+        <p>Installable web app configuration and metadata.</p>
+        <a href="manifest.json" target="_blank">Inspect manifest.json →</a>
+      </div>
+
+      <!-- Docs, Schemas & SQL -->
+      <div class="card" data-category="docs">
+        <span class="badge">PDF &amp; PPTX</span>
+        <h3>Reports &amp; Slide Decks</h3>
+        <p>Executive brochure and board presentation deck.</p>
+        <a href="docs/brochure.pdf" download>.pdf</a> |
+        <a href="docs/pitch-deck.pptx" download>.pptx</a>
+      </div>
+
+      <div class="card" data-category="docs">
+        <span class="badge">XLSX &amp; CSV</span>
+        <h3>Financial Ledger &amp; Data</h3>
+        <p>Structured workbook and comma-separated dataset.</p>
+        <a href="docs/ledger-model.xlsx" download>.xlsx</a> |
+        <a href="docs/data-export.csv" download>.csv</a>
+      </div>
+
+      <div class="card" data-category="docs">
+        <span class="badge">JSON &amp; SQL</span>
+        <h3>API Schema &amp; Database</h3>
+        <p>Machine-readable JSON structure and PostgreSQL dump.</p>
+        <a href="docs/schema.json" download>schema.json</a> |
+        <a href="docs/sample-ledger.sql" download>sample-ledger.sql</a>
+      </div>
+
+      <!-- Installers & Scripts -->
+      <div class="card" data-category="builds">
+        <span class="badge">DEB &amp; SH</span>
+        <h3>Linux &amp; ChromeOS Builds</h3>
+        <p>Debian package and Bash automation installer.</p>
+        <a href="releases/package-debian.deb" download>.deb</a> |
+        <a href="releases/install.sh" download>.sh</a>
+      </div>
+
+      <div class="card" data-category="builds">
+        <span class="badge">APK</span>
+        <h3>Android Release Package</h3>
+        <p>Direct mobile build package for Android testing.</p>
+        <a href="releases/mobile-preview.apk" download>Download .apk →</a>
+      </div>
+
+      <div class="card" data-category="builds">
+        <span class="badge">DMG / EXE / BAT</span>
+        <h3>macOS &amp; Windows Releases</h3>
+        <p>Cross-platform desktop installers and batch scripts.</p>
+        <a href="releases/installer-mac.dmg" download>.dmg</a> |
+        <a href="releases/setup-win.exe" download>.exe</a> |
+        <a href="releases/run-script.bat" download>.bat</a>
+      </div>
+    </div>
+  </section>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "project": "loren-ipsum-web",
+  "version": "1.0.0",
+  "port": 8085,
+  "environment": "penguin.linux.test",
+  "supported_formats": ["html", "css", "js", "svg", "webp", "json", "sql", "csv", "xlsx", "pdf", "pptx", "deb", "apk", "sh", "dmg", "exe", "bat"]
+}

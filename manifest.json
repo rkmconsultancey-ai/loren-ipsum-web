@@ -1,0 +1,15 @@
+{
+  "name": "Loren Ipsum Web Hub",
+  "short_name": "LorenIpsum",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#2e3440",
+  "theme_color": "#88c0d0",
+  "icons": [
+    {
+      "src": "assets/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
